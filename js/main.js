@@ -80,19 +80,20 @@ function selectPattern(id) {
 $("#sendDesign").addEventListener("click", () => {
   const p = PATTERNS.find((x) => x.id === state.pattern);
   const area = $("#area").value.trim(), loc = $("#location").value.trim();
+  const place = $("#place").selectedOptions[0].dataset.ar;
   const msg = [
-    "Hello Star Concrete! I'd like a quote for this design:",
-    `• Pattern: ${p.name}`,
-    `• Main colour: ${state.main.name}`,
-    `• Border / medallion colour: ${state.border.name}`,
-    `• Release (joints): ${state.release.name}`,
-    `• Compass medallion: ${state.medallion || p.id === "circle-compass" ? "Yes" : "No"}`,
-    `• Finish: ${state.gloss ? "Glossy sealer" : "Matte sealer"}`,
-    `• Place: ${$("#place").value}`,
-    `• Area: ${area ? area + " m²" : "to be measured"}`,
-    `• Location: ${loc || "-"}`,
+    "مرحبا ستار كونكريت! بدي سعر لهالتصميم:",
+    `• الطبعة: ${p.ar} (${p.name})`,
+    `• اللون الأساسي: ${state.main.ar}`,
+    `• لون الإطار / البوصلة: ${state.border.ar}`,
+    `• لون الفواصل (الريليز): ${state.release.ar}`,
+    `• بوصلة بالنص: ${state.medallion || p.id === "circle-compass" ? "إي" : "لا"}`,
+    `• اللمعة: ${state.gloss ? "سيلر لمّيع" : "سيلر مطفي"}`,
+    `• المكان: ${place}`,
+    `• المساحة: ${area ? area + " م²" : "بدها قياس"}`,
+    `• المنطقة: ${loc || "-"}`,
     "",
-    "Thank you!",
+    "شكراً!",
   ].join("\n");
   window.open(wa(msg), "_blank", "noopener");
 });
@@ -119,7 +120,7 @@ PATTERNS.forEach((p, i) => {
       <div class="p-actions">
         <button class="btn btn-primary small" type="button" data-try="${p.id}">Try it</button>
         ${hasPhotos ? `<button class="btn btn-outline small" type="button" data-photos>View photos (4)</button>` : ""}
-        <a class="btn btn-outline small" target="_blank" rel="noopener" href="${wa(`Hello Star Concrete! I'm interested in the ${p.name} pattern. Can you send me photos and a price?`)}">Ask on WhatsApp</a>
+        <a class="btn btn-outline small" target="_blank" rel="noopener" href="${wa(`مرحبا ستار كونكريت! مهتم بطبعة ${p.ar} (${p.name}). فيكن تبعتولي صور وسعر؟`)}">Ask on WhatsApp</a>
       </div>
     </div>`;
   grid.appendChild(card);

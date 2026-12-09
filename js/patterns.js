@@ -276,20 +276,20 @@ export const PATTERNS = [
 ];
 
 export const COLORS = [
-  { name: "Natural Grey", hex: "#8e9093" },
-  { name: "Charcoal", hex: "#55575c" },
-  { name: "Sandstone", hex: "#c9a46a" },
-  { name: "Desert Tan", hex: "#ddbb83" },
-  { name: "Cream", hex: "#e4d7bb" },
-  { name: "Terracotta", hex: "#bd5a2d" },
-  { name: "Brick Red", hex: "#9a3b27" },
-  { name: "Slate", hex: "#626c78" },
+  { name: "Natural Grey", ar: "رمادي طبيعي", hex: "#8e9093" },
+  { name: "Charcoal", ar: "فحمي", hex: "#55575c" },
+  { name: "Sandstone", ar: "رملي", hex: "#c9a46a" },
+  { name: "Desert Tan", ar: "بيج صحراوي", hex: "#ddbb83" },
+  { name: "Cream", ar: "كريمي", hex: "#e4d7bb" },
+  { name: "Terracotta", ar: "تيراكوتا", hex: "#bd5a2d" },
+  { name: "Brick Red", ar: "أحمر قرميدي", hex: "#9a3b27" },
+  { name: "Slate", ar: "رمادي مزرق", hex: "#626c78" },
 ];
 export const RELEASES = [
-  { name: "Charcoal", hex: "#26272a" },
-  { name: "Dark Walnut", hex: "#3f2517" },
-  { name: "Antique Grey", hex: "#5d5d5f" },
-  { name: "Deep Brick", hex: "#5a2215" },
+  { name: "Charcoal", ar: "فحمي", hex: "#26272a" },
+  { name: "Dark Walnut", ar: "جوزي غامق", hex: "#3f2517" },
+  { name: "Antique Grey", ar: "رمادي عتيق", hex: "#5d5d5f" },
+  { name: "Deep Brick", ar: "قرميدي غامق", hex: "#5a2215" },
 ];
 
 /* ---------------- shading ---------------- */
