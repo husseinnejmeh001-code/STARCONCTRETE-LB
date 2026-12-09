@@ -36,6 +36,7 @@ function draw() {
   );
   const p = PATTERNS.find((x) => x.id === state.pattern);
   $("#pvName").textContent = p.name + (state.medallion && p.id !== "circle-compass" ? " + compass" : "");
+  $("#pvAr").textContent = p.ar;
   $("#pvColors").textContent = `${state.main.name} · ${state.border.name} border · ${state.release.name} release`;
 }
 
@@ -113,7 +114,7 @@ PATTERNS.forEach((p, i) => {
       ${hasPhotos ? `<img src="assets/img/fan-terracotta-compass.jpg" alt="European fan stamped concrete by Star Concrete" loading="lazy"><span class="p-badge">Real project photos</span>` : `<canvas width="420" height="300" aria-hidden="true"></canvas><span class="p-badge soft">Pattern preview</span>`}
     </div>
     <div class="p-body">
-      <h3>${p.name}</h3>
+      <h3>${p.name} <span class="ar-name" lang="ar" dir="rtl">${p.ar}</span></h3>
       <p>${p.blurb}</p>
       <div class="p-actions">
         <button class="btn btn-primary small" type="button" data-try="${p.id}">Try it</button>

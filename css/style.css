@@ -35,6 +35,35 @@ section { padding: clamp(64px, 9vw, 120px) clamp(16px, 5vw, 64px); }
 .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s, transform .8s; }
 .reveal.in { opacity: 1; transform: none; }
 
+/* Arabic typography */
+:root { --ar-display: "Aref Ruqaa", "Amiri", serif; --ar-text: "Tajawal", "Segoe UI", sans-serif; }
+[lang="ar"] { font-family: var(--ar-text); }
+.ar-hero {
+  font-family: var(--ar-display); font-weight: 700; font-size: clamp(2.4rem, 5.5vw, 4rem); line-height: 1.2; margin: 0 0 .2rem;
+  background: linear-gradient(100deg, #f3d9a4 0%, var(--sand) 40%, #b8874a 70%, #f3d9a4 100%); background-size: 200% auto;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: shine 6s linear infinite; text-align: left; width: fit-content; filter: drop-shadow(0 4px 18px rgba(217,181,122,.25));
+}
+.ar-hero.small { font-size: clamp(1.9rem, 4vw, 2.8rem); text-align: center; background-image: linear-gradient(100deg, #fff 0%, #ffe3b0 45%, #fff 100%); background-size: 200% auto; }
+@keyframes shine { to { background-position: -200% center; } }
+.ar-quote {
+  margin: 1.2rem 0 0; padding: 12px 18px; max-width: 560px; font-size: 1.12rem; line-height: 1.8; color: #eadfcd;
+  border-inline-start: 4px solid; border-image: linear-gradient(180deg, var(--red), var(--blue)) 1;
+  background: linear-gradient(270deg, rgba(43,57,144,.28), rgba(228,37,46,.12) 60%, transparent);
+}
+.ar-quote em { font-style: normal; font-weight: 800; color: var(--sand); }
+.ar-title {
+  font-family: var(--ar-display); font-weight: 700; font-size: clamp(1.6rem, 3vw, 2.2rem); margin: -.3rem 0 .6rem; line-height: 1.3;
+  background: linear-gradient(90deg, var(--red), #ff6b5f 45%, #5a6fe0); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.ar-line { margin: -.2rem 0 .5rem !important; font-weight: 700; font-size: .98rem; color: var(--sand) !important; }
+.ar-name { display: block; font-family: var(--ar-display); font-weight: 700; font-size: 1.25rem; color: var(--sand); line-height: 1.4; margin-top: 2px; }
+.p-body h3 .ar-name { text-align: start; }
+.preview-label .ar-name { font-size: 1.05rem; }
+.brand-sub .ar { font-family: var(--ar-text); letter-spacing: 0; font-size: .78rem; color: var(--sand); text-transform: none; }
+@media (max-width: 520px) { .brand-sub .ar { display: none; } }
+.ar-foot { font-family: var(--ar-display); font-size: 1.3rem; color: var(--sand); }
+
 /* buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 52px; padding: 0 26px; border-radius: 99px; border: 0; font-weight: 700; font-size: .98rem; text-decoration: none; transition: transform .15s, background .2s, box-shadow .2s, color .2s; }
 .btn:active { transform: scale(.97); }

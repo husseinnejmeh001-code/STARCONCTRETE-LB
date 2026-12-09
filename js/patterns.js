@@ -264,15 +264,15 @@ function drawCircleCompass(ctx, W, H, rnd, s) {
 /* ---------------- catalogue ---------------- */
 
 export const PATTERNS = [
-  { id: "european-fan", name: "European Fan", draw: drawFan, blurb: "Classic fan-shaped cobble arcs: an elegant, old-world look for driveways and courtyards." },
-  { id: "decor", name: "Decor", draw: drawDecor, blurb: "Free-form stone with flowing coloured borders: made to be different." },
-  { id: "edinburgh", name: "Edinburgh Stamp", draw: drawEdinburgh, blurb: "Rectangular hand-cut setts in random lengths, like an old European street." },
-  { id: "mexican", name: "Mexican", draw: drawMexican, blurb: "Large square slabs with deep joints and diamond accents: bold and clean." },
-  { id: "circle-compass", name: "Circle & Compass", draw: drawCircleCompass, blurb: "A circular cobble medallion with a compass rose: the centrepiece of any yard." },
-  { id: "ashlar", name: "Ashlar", draw: drawAshlar, blurb: "Rectangular slate pieces in mixed sizes for a natural cut-stone floor." },
-  { id: "wood", name: "Wood Stamp", draw: drawWood, blurb: "Wooden planks with real grain, knots and nail holes, but made of concrete." },
-  { id: "10x10", name: "10 × 10", draw: draw10x10, blurb: "Small square cobbles in a neat grid: timeless and practical." },
-  { id: "cobblestone", name: "Cobble Stone", draw: drawCobble, blurb: "Rounded cobbles in running rows: the traditional village-square look." },
+  { id: "european-fan", name: "European Fan", ar: "المروحة الأوروبية", draw: drawFan, blurb: "Classic fan-shaped cobble arcs: an elegant, old-world look for driveways and courtyards." },
+  { id: "decor", name: "Decor", ar: "ديكور", draw: drawDecor, blurb: "Free-form stone with flowing coloured borders: made to be different." },
+  { id: "edinburgh", name: "Edinburgh Stamp", ar: "طبعة إدنبرة", draw: drawEdinburgh, blurb: "Rectangular hand-cut setts in random lengths, like an old European street." },
+  { id: "mexican", name: "Mexican", ar: "المكسيكي", draw: drawMexican, blurb: "Large square slabs with deep joints and diamond accents: bold and clean." },
+  { id: "circle-compass", name: "Circle & Compass", ar: "الدائرة والبوصلة", draw: drawCircleCompass, blurb: "A circular cobble medallion with a compass rose: the centrepiece of any yard." },
+  { id: "ashlar", name: "Ashlar", ar: "أشلار", draw: drawAshlar, blurb: "Rectangular slate pieces in mixed sizes for a natural cut-stone floor." },
+  { id: "wood", name: "Wood Stamp", ar: "طبعة الخشب", draw: drawWood, blurb: "Wooden planks with real grain, knots and nail holes, but made of concrete." },
+  { id: "10x10", name: "10 × 10", ar: "عشرة × عشرة", draw: draw10x10, blurb: "Small square cobbles in a neat grid: timeless and practical." },
+  { id: "cobblestone", name: "Cobble Stone", ar: "حجر الكوبل", draw: drawCobble, blurb: "Rounded cobbles in running rows: the traditional village-square look." },
 ];
 
 export const COLORS = [
