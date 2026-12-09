@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Star Concrete | Stamped &amp; Colored Concrete in Lebanon</title>
+  <meta name="description" content="Star Concrete: stamped and colored concrete for driveways, courtyards, gardens and pool decks. European Fan, Edinburgh, Ashlar, Wood Stamp, compass medallions and more. Design yours online and get a quote on WhatsApp.">
+  <meta name="theme-color" content="#1c1d22">
+  <meta property="og:title" content="Star Concrete | Stamped & Colored Concrete">
+  <meta property="og:description" content="Design your stamped concrete online and get a quote on WhatsApp.">
+  <meta property="og:image" content="assets/img/villa-circle.jpg">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#designer">Skip to the designer</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Star Concrete home">
+      <img src="assets/logo-mark.svg" alt="" width="46" height="46">
+      <span class="brand-text"><span class="brand-name">Star Concrete</span><span class="brand-sub">Colored &amp; Stamped Concrete</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#designer">Design yours</a>
+      <a href="#patterns">Patterns</a>
+      <a href="#projects">Projects</a>
+      <a href="#process">How we work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-wa small header-cta" href="https://wa.me/96171004573" target="_blank" rel="noopener" data-wa="Hello Star Concrete! I'd like some information about stamped concrete.">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp
+    </a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="eyebrow">Stamped · Colored · Sealed</p>
+        <h1>Concrete that looks like <em>stone, brick&nbsp;&amp;&nbsp;wood</em>, and lasts for years.</h1>
+        <p class="lead">Star Concrete specialises in decorative concrete: every colour and every stamped pattern, for driveways, courtyards, gardens and pool decks. Design your floor below and send it to us in one tap.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#designer">Design your floor</a>
+          <a class="btn btn-ghost" href="tel:+96171004573">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg> 71 004 573
+          </a>
+        </div>
+        <ul class="hero-pills">
+          <li>9 stamp patterns</li><li>Custom colours</li><li>Compass medallions</li><li>Free quote on WhatsApp</li>
+        </ul>
+      </div>
+      <a class="scroll-cue" href="#why" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- WHY -->
+    <section id="why" class="why reveal">
+      <div class="why-card"><span class="ico">🎨</span><h3>Any colour, any pattern</h3><p>Main colour, border colour and an antique release that makes every joint look real.</p></div>
+      <div class="why-card"><span class="ico">🛡️</span><h3>Strong &amp; long-lasting</h3><p>A solid concrete slab with a protective sealer on top, made for cars, sun and rain.</p></div>
+      <div class="why-card"><span class="ico">🧽</span><h3>Easy to maintain</h3><p>No loose pavers and no weeds between the stones. Wash it, and re-seal from time to time.</p></div>
+      <div class="why-card"><span class="ico">⭐</span><h3>One-of-a-kind designs</h3><p>Borders, flowing ribbons and compass medallions turn a yard into a statement.</p></div>
+    </section>
+
+    <!-- DESIGNER -->
+    <section id="designer" class="designer reveal">
+      <div class="section-head">
+        <p class="eyebrow">Interactive</p>
+        <h2>Design your stamped floor</h2>
+        <p class="muted">Choose a pattern and colours and see a live preview, then send the design to us on WhatsApp for a quote.</p>
+      </div>
+
+      <div class="designer-grid">
+        <div class="preview-wrap">
+          <div class="preview" id="preview">
+            <canvas id="previewCanvas" width="720" height="720" aria-label="Live preview of your stamped concrete design" role="img"></canvas>
+            <div class="preview-label"><strong id="pvName">European Fan</strong><span id="pvColors">Terracotta · Charcoal release</span></div>
+            <button class="shuffle" id="shuffle" type="button" title="New stone layout">🎲 Shuffle stones</button>
+          </div>
+          <p class="note">This is an illustration to help you choose. The real stamp, texture and colour tone will be confirmed with you on site.</p>
+        </div>
+
+        <form class="controls" id="designForm" onsubmit="return false">
+          <fieldset>
+            <legend>1 · Pattern</legend>
+            <div class="chips" id="patternChips"></div>
+          </fieldset>
+          <fieldset>
+            <legend>2 · Main colour</legend>
+            <div class="swatches" id="mainSwatches"></div>
+          </fieldset>
+          <fieldset>
+            <legend>3 · Border / medallion colour</legend>
+            <div class="swatches" id="borderSwatches"></div>
+          </fieldset>
+          <fieldset>
+            <legend>4 · Antique release (joint colour)</legend>
+            <div class="swatches" id="releaseSwatches"></div>
+          </fieldset>
+          <fieldset class="toggles">
+            <legend>5 · Extras</legend>
+            <label class="switch"><input type="checkbox" id="medallion"><span></span> Compass medallion in the centre</label>
+            <label class="switch"><input type="checkbox" id="gloss" checked><span></span> Glossy sealer (wet look)</label>
+          </fieldset>
+          <fieldset class="quote">
+            <legend>6 · Your project</legend>
+            <div class="row">
+              <label>Area (m²)<input id="area" type="number" min="1" inputmode="numeric" placeholder="e.g. 150"></label>
+              <label>Location<input id="location" type="text" placeholder="Town / area"></label>
+            </div>
+            <label>Where is it?
+              <select id="place">
+                <option>Driveway</option><option>Courtyard / yard</option><option>Garden path</option><option>Pool deck</option><option>Terrace / balcony</option><option>Other</option>
+              </select>
+            </label>
+          </fieldset>
+          <button class="btn btn-wa block" id="sendDesign" type="button">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg>
+            Send this design for a quote
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- PATTERNS -->
+    <section id="patterns" class="patterns reveal">
+      <div class="section-head">
+        <p class="eyebrow">Our catalog</p>
+        <h2>Stamp patterns</h2>
+        <p class="muted">Every pattern can be made in any colour combination. Tap a pattern to try it in the designer.</p>
+      </div>
+      <div class="pattern-grid" id="patternGrid"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects reveal">
+      <div class="section-head">
+        <p class="eyebrow">Real work</p>
+        <h2>Projects: European Fan</h2>
+        <p class="muted">Driveways and courtyards finished by Star Concrete, with fan and cobble patterns and coloured compass medallions.</p>
+      </div>
+      <div class="gallery">
+        <figure class="g-tall"><img src="assets/img/villa-circle.jpg" alt="Villa courtyard in sandstone stamped concrete with a grey and cobble circle" loading="lazy"><figcaption>Sandstone &amp; grey circle</figcaption></figure>
+        <figure><img src="assets/img/fan-terracotta-compass.jpg" alt="Terracotta European fan stamped concrete with a grey compass medallion" loading="lazy"><figcaption>Terracotta fan + grey compass</figcaption></figure>
+        <figure><img src="assets/img/fan-grey-compass.jpg" alt="Grey cobble stamped driveway with a sand-coloured ring and red compass" loading="lazy"><figcaption>Grey cobble + sand ring</figcaption></figure>
+        <figure><img src="assets/img/fan-red-compass.jpg" alt="Red cobble circle with a turquoise compass on sandstone flagstone" loading="lazy"><figcaption>Red circle + turquoise compass</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="process reveal">
+      <div class="section-head">
+        <p class="eyebrow">How we work</p>
+        <h2>From bare ground to a finished floor</h2>
+      </div>
+      <ol class="steps">
+        <li><b>01</b><h3>Visit &amp; design</h3><p>We measure the area and agree on the pattern, colours and borders with you.</p></li>
+        <li><b>02</b><h3>Prepare the base</h3><p>Levelling, compacting and formwork so the slab is strong and drains well.</p></li>
+        <li><b>03</b><h3>Pour, colour &amp; stamp</h3><p>Fresh concrete is coloured, then stamped with the pattern you chose while it's still soft.</p></li>
+        <li><b>04</b><h3>Wash &amp; seal</h3><p>The release is washed out to reveal the antique look, then sealed for protection and shine.</p></li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact reveal">
+      <div class="contact-card">
+        <img src="assets/logo-mark.svg" alt="" width="84" height="84">
+        <h2>Let's build something that stands out.</h2>
+        <p>Talk directly to <strong>Ahmad Nijmeh</strong> at Star Concrete. Send photos of your space, ask for a visit, or ask about any pattern.</p>
+        <div class="contact-ctas">
+          <a class="btn btn-wa" href="https://wa.me/96171004573" target="_blank" rel="noopener" data-wa="Hello Star Concrete! I'd like a quote for stamped concrete.">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg> Chat on WhatsApp
+          </a>
+          <a class="btn btn-ghost light" href="tel:+96171004573">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-phone"/></svg> Call 71 004 573
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span class="brand-name">Star Concrete</span>, colored &amp; stamped concrete · Lebanon</p>
+    <p class="muted small">© <span id="year"></span> Star Concrete. All rights reserved.</p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/96171004573" target="_blank" rel="noopener" aria-label="Chat with Star Concrete on WhatsApp" data-wa="Hello Star Concrete! I have a question.">
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <dialog id="lightbox" class="lightbox">
+    <button class="lb-close" type="button" aria-label="Close">✕</button>
+    <button class="lb-nav prev" type="button" aria-label="Previous photo">‹</button>
+    <img src="" alt="">
+    <button class="lb-nav next" type="button" aria-label="Next photo">›</button>
+    <p class="lb-cap"></p>
+  </dialog>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></symbol>
+  </svg>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
